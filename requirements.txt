@@ -1,0 +1,4 @@
+# Hardware-free simulator and unit tests use Python standard library only.
+# Install these only when running live hardware mode (--mcu / --lidar):
+pyserial>=3.5
+rplidar-roboticia>=0.9.5
